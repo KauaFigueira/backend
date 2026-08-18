@@ -1,0 +1,44 @@
+.form-card {
+    display: flex;
+    flex-direction: column  ;
+    justify-content: center;
+    padding: 0.5rem;
+    box-shadow: 0 1px 4px rgba(0, 0.6, 0.6, 0.6);
+    background-color: #ffffff;
+    border-radius: 8px;
+    margin: 2rem;
+    width: 35%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form-card-title {
+    width: 100%;
+    text-align: left;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    border: none;
+    font-weight: bold;
+    font-family: 'Roboto', sans-serif;
+}
+
+.btn {
+    background-color: #5483f9;
+    color: #2c2c2c;
+    padding: 0.5rem 8rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.favoritos {
+    background-color: #f85441;
+    color: #2c2c2c;
+    padding: 0.5rem 8rem;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+  

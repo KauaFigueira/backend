@@ -1,0 +1,13 @@
+.AppBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 5px;
+}
+
+.logo {
+  width: auto;
+  height: auto;
+  margin-right: 10px;
+}
